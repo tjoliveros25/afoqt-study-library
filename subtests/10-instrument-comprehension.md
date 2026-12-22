@@ -1,0 +1,30 @@
+# 10. Instrument Comprehension
+
+> Unofficial. Links to resources only — no test questions or answers. See [INTEGRITY.md](../INTEGRITY.md).  
+> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice · 🏷️ = commercial
+
+*Reading the attitude indicator and compass to picture an aircraft's heading, pitch, and bank.*
+
+**📄 Official**
+- [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Shows the instrument format.
+- [FAA Pilot's Handbook of Aeronautical Knowledge](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak) · Free government book; see the *Flight Instruments* chapter for the attitude and heading indicators.
+- [FAA Aviation Handbooks](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) · Includes the free *Instrument Flying Handbook* (attitude instrument flying).
+
+**📚 Books**
+- 🏷️ Instrument comprehension chapters in [Barron's or Trivium](../general/whole-test-resources.md#books-that-cover-the-whole-test).
+
+**🎥 Videos**
+- [How the Attitude Indicator Works (Private Pilot Ground Lesson 29)](https://www.youtube.com/watch?v=ZBU55yIje-Y) — YouTube · Everything a student pilot needs to know about the instrument.
+- [The Attitude Indicator](https://www.youtube.com/watch?v=ohBZHKIIA_c) — YouTube · How it works and how to read it, with graphic examples.
+- 🏷️ [AFOQT Instrument Comprehension](https://www.youtube.com/watch?v=pwf0CoXFzqI) — YouTube (ASVAB Tutoring lesson series) · AFOQT-specific walkthrough.
+- [AFOQT Instrument Comprehension: How to read the compass](https://www.youtube.com/watch?v=FfoWxOpI5TQ) — YouTube · Part of a series on reading the dials quickly.
+- 🏷️ [AFOQT Instrument Comprehension free practice question](https://www.youtube.com/watch?v=g3-ICSFyTlU) — YouTube (iPREP) · One worked example.
+
+**🛠️ Practice**
+- [FlightGear](https://www.flightgear.org) · Free, open-source flight simulator — watch the instruments respond as you bank and climb.
+
+---
+
+[← Table Reading](09-table-reading.md) · [All subtests](../README.md#subtests) · [Block Counting →](11-block-counting.md)
+
+*Last checked: 2026-12-15*

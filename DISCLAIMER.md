@@ -1,0 +1,11 @@
+# Disclaimer
+
+This is an **unofficial, volunteer-maintained** study library.
+
+- It is **not** produced, endorsed, sponsored, or reviewed by the Department of the Air Force, the U.S. Air Force, the U.S. Space Force, Air Force ROTC, Air University, the Air Force Personnel Center (AFPC), or Pearson.
+- Mention of the Air Force, AFROTC, or the AFOQT is descriptive only. It does not imply any endorsement.
+- This repository does **not** use Air Force or Space Force logos, symbols, emblems, seals, or other trademarks. The Department of the Air Force controls use of its marks through its Branding and Trademark Licensing Office (<https://www.trademark.af.mil>); please do not add them to this project.
+- Information about the test's format, timing, scoring, eligibility, and retesting can change. **Your detachment cadre, your Test Control Officer, and official Air Force publications are the authority.** If anything here conflicts with them, they are right and this repo is wrong — please open an issue so we can fix it.
+- Nothing here guarantees any score, selection, or outcome.
+- Links to commercial products are for awareness only and are not endorsements.
+- Summaries of community advice (for example, from Reddit or pilot forums) reflect what posters said, not verified facts.
