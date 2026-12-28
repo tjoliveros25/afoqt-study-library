@@ -6,6 +6,7 @@
 *Reading the attitude indicator and compass to picture an aircraft's heading, pitch, and bank.*
 
 **📄 Official**
+- [OATTS](https://af-oatts.github.io/) · The Air Force-endorsed familiarization software. Start with its AFOQT lessons, strategies, and knowledge checks. See [how to get it](../README.md#getting-oatts).
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Shows the instrument format.
 - [FAA Pilot's Handbook of Aeronautical Knowledge](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak) · Free government book; see the *Flight Instruments* chapter for the attitude and heading indicators.
 - [FAA Aviation Handbooks](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) · Includes the free *Instrument Flying Handbook* (attitude instrument flying).
@@ -25,6 +26,6 @@
 
 ---
 
-[← Table Reading](09-table-reading.md) · [All subtests](../README.md#subtests) · [Block Counting →](11-block-counting.md)
+[← Table Reading](09-table-reading.md) · [All subtests](../README.md#subtests) · [Study tracker](../general/study-tracker.md) · [Block Counting →](11-block-counting.md)
 
-*Last checked: 2026-12-15*
+*Last checked: 2026-12-28*

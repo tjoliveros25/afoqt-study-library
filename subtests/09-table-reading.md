@@ -6,6 +6,7 @@
 *Finding a value in a grid from X and Y coordinates — about 10 seconds per question.*
 
 **📄 Official**
+- [OATTS](https://af-oatts.github.io/) · The Air Force-endorsed familiarization software. Start with its AFOQT lessons, strategies, and knowledge checks. See [how to get it](../README.md#getting-oatts).
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Shows the exact table format.
 
 **📚 Books**
@@ -19,6 +20,6 @@
 
 ---
 
-[← Physical Science](08-physical-science.md) · [All subtests](../README.md#subtests) · [Instrument Comprehension →](10-instrument-comprehension.md)
+[← Physical Science](08-physical-science.md) · [All subtests](../README.md#subtests) · [Study tracker](../general/study-tracker.md) · [Instrument Comprehension →](10-instrument-comprehension.md)
 
-*Last checked: 2026-12-15*
+*Last checked: 2026-12-28*

@@ -15,6 +15,10 @@ Thanks for helping other cadets find good resources. Please read [INTEGRITY.md](
    - a specific subtest → its page in [`subtests/`](subtests/)
    - a book, practice test, or course that covers every subtest → [`general/whole-test-resources.md`](general/whole-test-resources.md)
    - general tips or tips videos → [`general/study-advice.md`](general/study-advice.md)
+   - TBAS or PCSM resources → [`general/tbas-and-pcsm.md`](general/tbas-and-pcsm.md)
+   - an update to an AFROTC rule or deadline → [`general/afrotc-requirements.md`](general/afrotc-requirements.md). **Link the official page and give the date you checked it.** Label detachment-specific rules as local.
+
+   New to GitHub? See [How to use GitHub](docs/HOWTO.md).
 
    Each subtest page lists resources under the same headings, in this order:
 
@@ -47,6 +51,8 @@ Thanks for helping other cadets find good resources. Please read [INTEGRITY.md](
 - ✅ Books that build general knowledge (vocabulary, math, science, aviation, leadership), free or commercial
 - ✅ General study advice that doesn't describe test content
 - ❌ Anything claiming "real," "actual," "leaked," or "recalled" questions
+- ❌ OATTS installers, lessons, questions, or screenshots copied into this repo. Link to <https://af-oatts.github.io/> instead
+- ❌ Air Force or Space Force logos, emblems, or insignia
 - ❌ Links to paid content without a 🏷️ tag, or affiliate/referral links
 - ❌ Pirated copies of books or courses
 - ❌ Personal information about anyone
@@ -57,4 +63,6 @@ Anyone can suggest a public resource. If you've **already taken the AFOQT**, sti
 
 ## Review
 
-A maintainer checks every pull request for integrity, link quality, and tone before merging. Maintainers should ask detachment cadre to look over the repository periodically.
+A maintainer checks every pull request for integrity, link quality, and tone before merging. An automatic link check runs on every pull request and once a week (see the **Actions** tab). Maintainers should ask detachment cadre to look over the repository periodically.
+
+Please also follow the [Code of Conduct](CODE_OF_CONDUCT.md).

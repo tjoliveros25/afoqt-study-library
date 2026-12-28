@@ -6,6 +6,7 @@
 *Vocabulary: finding the word closest in meaning.*
 
 **📄 Official**
+- [OATTS](https://af-oatts.github.io/) · The Air Force-endorsed familiarization software. Start with its AFOQT lessons, strategies, and knowledge checks. See [how to get it](../README.md#getting-oatts).
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Format and sample items.
 
 **📚 Books**
@@ -23,6 +24,6 @@
 
 ---
 
-[← Arithmetic Reasoning](02-arithmetic-reasoning.md) · [All subtests](../README.md#subtests) · [Math Knowledge →](04-math-knowledge.md)
+[← Arithmetic Reasoning](02-arithmetic-reasoning.md) · [All subtests](../README.md#subtests) · [Study tracker](../general/study-tracker.md) · [Math Knowledge →](04-math-knowledge.md)
 
-*Last checked: 2026-12-15*
+*Last checked: 2026-12-28*

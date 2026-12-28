@@ -1,35 +1,86 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="AFOQT Study Library — official and free resources for the AFOQT and TBAS" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/badges/status.svg" alt="status: unofficial">
+  <img src="assets/badges/test-content.svg" alt="test content: none">
+  <img src="assets/badges/license.svg" alt="license: CC BY 4.0">
+  <img src="assets/badges/checked.svg" alt="last checked: 2026-12-28">
+  <img src="assets/badges/contributions.svg" alt="contributions: welcome">
+</p>
+
+<p align="center">
+  <a href="#start-here-official-sources"><b>Start here</b></a> ·
+  <a href="#getting-oatts">Get OATTS</a> ·
+  <a href="general/afrotc-requirements.md">What AFROTC says</a> ·
+  <a href="#subtests">Subtests</a> ·
+  <a href="general/tbas-and-pcsm.md">TBAS &amp; PCSM</a> ·
+  <a href="general/study-tracker.md">Study tracker</a> ·
+  <a href="CONTRIBUTING.md">Contribute</a>
+</p>
+
 # AFOQT Study Library
 
-**A cadet-built list of official and free resources — books, websites, videos, and practice tools — for learning the skills the Air Force Officer Qualifying Test (AFOQT) measures.**
+A cadet-built index of **official and free resources** (software, books, websites, videos, and practice tools) for learning the skills the Air Force Officer Qualifying Test (AFOQT) and the Test of Basic Aviation Skills (TBAS) measure.
 
-> **Unofficial.** Not produced, endorsed, or reviewed by the Department of the Air Force, Air Force ROTC, AFPC, or Pearson. This library points to resources; it does not contain test questions or answers. See [DISCLAIMER.md](DISCLAIMER.md) and [INTEGRITY.md](INTEGRITY.md).
+> **Unofficial.** Not produced, endorsed, or reviewed by the Department of the Air Force, Air Force ROTC, AFRL, AFPC, or Pearson. This library points to resources; it contains **no test questions or answers**. See [DISCLAIMER.md](DISCLAIMER.md) and [INTEGRITY.md](INTEGRITY.md).
 
-## How this library is organized
+## Contents
 
-| Document | What's in it |
-|----------|--------------|
-| **README** (this page) | Official sources and the index |
-| [Study advice](general/study-advice.md) | How to use the list, what cadets recommend, tips videos, the AFROTC study rule |
-| [Whole-test resources](general/whole-test-resources.md) | Prep books that cover every subtest, free full-length practice, full courses and channels |
-| [Subtest pages](#subtests) | One page per subtest |
-
-Every subtest page lists resources in the same order:
-
-**📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice** · 🏷️ marks commercial content (not an endorsement)
+- [Start here: official sources](#start-here-official-sources)
+- [Getting OATTS](#getting-oatts)
+- [What AFROTC says](#what-afrotc-says)
+- [Subtests](#subtests)
+- [TBAS & PCSM](#tbas--pcsm)
+- [Study tools](#study-tools)
+- [Red flags: what to avoid](#red-flags-what-to-avoid)
 
 ## Start here: official sources
 
 Always start with these. If anything in this library disagrees with them, they win.
 
-- 📄 [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) — airforce.com · Official description and sample items for every subtest. Read it first.
-- 📄 [DAF-approved AFOQT prep materials](https://access.afpc.af.mil/pcsmdmz/Form%20T.HTML) — AFPC · Prep material that AFROTC detachments link to.
+- 📄 **[OATTS — Official AFOQT & TBAS Test-familiarization Software](https://af-oatts.github.io/)** · Free, offline software from Air Force Research Laboratory researchers with AFOQT lessons, test-taking strategies, practice questions, and knowledge checks, plus TBAS modules. AFPC calls it authorized and approved by the Air Force. **The best first step.**
+- 📄 [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) — airforce.com · Official description and sample items for every subtest.
+- 📄 [afrotc.com — Academic Requirements](https://www.afrotc.com/what-it-takes/academic/) · AFROTC's own AFOQT deadlines, retest rules, and prep advice. Summarized in [What AFROTC says](general/afrotc-requirements.md).
+- 📄 [AFPC: PCSM / TBAS prep page](https://access.afpc.af.mil/pcsmdmz/Form%20T.HTML) · Links OATTS and the pamphlet. Some computers can't open `af.mil` sites without DoD certificates; if it won't load, ask your cadre.
 - 📄 [AFOQT test information](https://www.pearsonvue.com/us/en/afoqt.html) — Pearson · Scheduling, test-day rules, test centers.
-- 📄 [DAFMAN 36-2664, Personnel Assessment Program](https://static.e-publishing.af.mil/production/1/af_a1/publication/dafman36-2664/dafman36-2664.pdf) — Air Force e-Publishing · The publication that governs Air Force testing, including test security.
-- **Your detachment cadre and Test Control Officer** — the authority on eligibility, minimum scores, waivers, retests, and scheduling.
+- 📄 [DAFMAN 36-2664, Personnel Assessment Program](https://static.e-publishing.af.mil/production/1/af_a1/publication/dafman36-2664/dafman36-2664.pdf) · The publication that governs Air Force testing, including test security.
+- **Your detachment cadre and Test Control Officer** · The authority on your deadlines, eligibility, waivers, retests, and scheduling.
+
+## Getting OATTS
+
+1. Download it **only** from the official page: **<https://af-oatts.github.io/>**. Don't use copies from other sites.
+2. Pick your system: **Windows**, **macOS** (Apple Silicon or Intel), or **Linux**. Downloads are about 250 MB.
+3. Once installed, it works **fully offline**: no account, ads, or fees.
+4. **On a school or government computer**, ask IT or your cadre before installing. If your computer warns you about the installer, check with your cadre rather than turning off security settings.
+5. OATTS is open source; its code is public at [github.com/af-oatts](https://github.com/af-oatts).
+
+[⬆ Back to top](#afoqt-study-library)
+
+## What AFROTC says
+
+The [afrotc.com](https://www.afrotc.com/what-it-takes/academic/) requirements, with what they mean in practice (checked 2026-12-28):
+
+| Topic | What it means for you |
+|---|---|
+| **Who** | Required for all cadets on scholarship, and to be **sent up for the POC Selection Process (PSP)** so you can enter the POC |
+| **First attempt** | afrotc.com: by 31 Dec of your AS200/250 (sophomore) year. **Many detachments require it by the end of your first term — follow your detachment** |
+| **Pass by** | **Before you're sent to Field Training**, normally by the end of your sophomore (AS200) year. A passing score is needed to compete for PSP and go to Field Training. afrotc.com's listed outer deadline is the end of AS300, but don't plan around it |
+| **Attempts** | Up to three chances to pass Verbal and Quantitative; retest no sooner than 90 days apart |
+| **Scoring** | Superscored across all composites |
+| **Composites** | Pilot · Combat Systems Officer · Air Battle Manager · Verbal · Quantitative · Academic Aptitude |
+| **Rated minimums** | Pilot 25 for pilots · CSO 25 for CSOs ([Flight page](https://www.afrotc.com/campus-life/flight/)). **These are eligibility floors, not competitive scores.** Rated selection ranks cadets against each other, so aim well above them |
+
+Full summary, detachment differences, and sources: **[What AFROTC says →](general/afrotc-requirements.md)**
+
+[⬆ Back to top](#afoqt-study-library)
 
 ## Subtests
 
-Counts and times as listed by public detachment and test-administrator pages — **confirm with your TCO, as they can change.**
+Each page lists resources in the same order: **📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice** · 🏷️ = commercial (not an endorsement)
+
+Question counts and times come from public detachment and test-administrator pages. **Confirm them with your TCO, as they can change.**
 
 | # | Subtest | Questions | Time |
 |---|---------|:--:|:--:|
@@ -46,23 +97,48 @@ Counts and times as listed by public detachment and test-administrator pages —
 | 11 | [Block Counting](subtests/11-block-counting.md) | 30 | 5 min |
 | 12 | [Aviation Information](subtests/12-aviation-information.md) | 20 | 8 min |
 
+[⬆ Back to top](#afoqt-study-library)
+
+## TBAS & PCSM
+
+The **TBAS** is a computer-based test of psychomotor, spatial, and multitasking skills. afrotc.com lists it as a step before competing for a **rated** slot (Pilot, CSO, ABM, RPA) in the fall of your AS300 year. Your TBAS, AFOQT Pilot score, and flying hours combine into your **PCSM** score. OATTS includes TBAS modules.
+
+**[TBAS & PCSM page →](general/tbas-and-pcsm.md)**
+
+## Study tools
+
+| Page | What it's for |
+|------|---------------|
+| [Study advice](general/study-advice.md) | A simple five-step plan, AFROTC's prep advice, what cadets recommend, tips videos |
+| [Study tracker](general/study-tracker.md) | A checklist to copy and tick off, subtest by subtest |
+| [Whole-test resources](general/whole-test-resources.md) | OATTS, prep books that cover every subtest, free full-length practice, courses and channels |
+| [How to use GitHub](docs/HOWTO.md) | For cadets new to GitHub: reading, downloading, using the tracker, suggesting a resource |
+
+[⬆ Back to top](#afoqt-study-library)
+
 ## Red flags: what to avoid
 
-Stay away from — and [report](INTEGRITY.md#reporting) — any resource that:
+Stay away from, and [report](INTEGRITY.md#reporting), any resource that:
 
-- Claims to have **"real," "actual," "leaked," or "recalled"** AFOQT questions.
+- Claims to have **"real," "actual," "leaked," or "recalled"** AFOQT or TBAS questions.
 - Asks people who took the test to share what was on it.
+- Offers OATTS from anywhere other than its official page.
 - Promises a guaranteed score.
 - Offers pirated copies of prep books.
 
 Sharing or possessing actual test content is test compromise. See [INTEGRITY.md](INTEGRITY.md).
 
-> **AFROTC study rule:** detachments state that, under AFROTC policy, cadets who have already taken the AFOQT may not join group study sessions with cadets who haven't. See [Study advice](general/study-advice.md).
+> **AFROTC study rule:** detachments state that, under AFROTC policy, cadets who have already taken the AFOQT may not join group study sessions with cadets who haven't. See [Study advice](general/study-advice.md#the-afrotc-study-rule).
 
 ## Contributing
 
-Know a great resource? See [CONTRIBUTING.md](CONTRIBUTING.md). Every link must meet the [integrity policy](INTEGRITY.md).
+Know a great resource? See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). New to GitHub? Start with [How to use GitHub](docs/HOWTO.md). Every link must meet the [integrity policy](INTEGRITY.md).
 
-> **Note on videos:** videos were selected from their titles and descriptions. Watch one before you rely on it, and report any that cross the line.
+## Footnotes
 
-*Last checked: 2026-12-15 · Content licensed [CC BY 4.0](LICENSE.md); linked resources belong to their owners.*
+- **Videos** were selected from their titles and descriptions. Watch one before you rely on it, and report any that cross the line.
+- **Policy details** are summarized from public AFROTC and detachment pages with links and check dates. They can change; your cadre have the final word.
+- This project uses **no Air Force or Space Force logos or insignia**. The banner is an original illustration of a generic flight instrument.
+- Content is licensed [CC BY 4.0](LICENSE.md); linked resources belong to their owners.
+
+[⬆ Back to top](#afoqt-study-library)

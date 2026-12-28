@@ -6,6 +6,7 @@
 *Turning word problems into math: rates, ratios, percents, averages.*
 
 **📄 Official**
+- [OATTS](https://af-oatts.github.io/) · The Air Force-endorsed familiarization software. Start with its AFOQT lessons, strategies, and knowledge checks. See [how to get it](../README.md#getting-oatts).
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Format and sample items.
 
 **📚 Books**
@@ -25,6 +26,6 @@
 
 ---
 
-[← Verbal Analogies](01-verbal-analogies.md) · [All subtests](../README.md#subtests) · [Word Knowledge →](03-word-knowledge.md)
+[← Verbal Analogies](01-verbal-analogies.md) · [All subtests](../README.md#subtests) · [Study tracker](../general/study-tracker.md) · [Word Knowledge →](03-word-knowledge.md)
 
-*Last checked: 2026-12-15*
+*Last checked: 2026-12-28*

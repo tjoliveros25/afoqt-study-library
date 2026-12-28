@@ -4,10 +4,12 @@
 
 ## Integrity checklist (required)
 
-- [ ] No link claims to have "real," "actual," "leaked," or "recalled" AFOQT questions.
+- [ ] No link claims to have "real," "actual," "leaked," or "recalled" AFOQT or TBAS questions.
 - [ ] Nothing I added describes or reconstructs content from a real AFOQT.
 - [ ] Commercial content is tagged 🏷️, and there are no affiliate or referral links.
 - [ ] No pirated books or courses.
+- [ ] OATTS is linked only to https://af-oatts.github.io/ — no copied installers, lessons, questions, or screenshots.
+- [ ] Any AFROTC rule I added links the official page and gives the date I checked it.
 - [ ] No Air Force or Space Force logos or insignia.
 - [ ] No personal information about anyone.
 - [ ] If I have already taken the AFOQT, I added only public resources and general, non-content advice.

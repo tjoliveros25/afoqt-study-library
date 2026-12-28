@@ -8,15 +8,23 @@ AFROTC cadets live by an honor code built on not lying, stealing, or cheating. O
 
 The AFOQT is **controlled test material** under Department of the Air Force testing policy (see DAFMAN 36-2664, *Personnel Assessment Program*, the publication that governs Air Force personnel testing). Unauthorized discussion, disclosure, or possession of controlled test material is treated as test compromise, and for military members it can be punishable under the UCMJ.
 
+The same applies to the **TBAS**.
+
 So this repository **never** contains, and contributors must **never** submit:
 
-- Questions, passages, tables, diagrams, or answer choices from any real AFOQT administration.
+- Questions, passages, tables, diagrams, or answer choices from any real AFOQT or TBAS administration.
 - "Recalled," "reconstructed," or "close to the real thing" questions based on someone's memory of taking the test.
 - Lists of which specific words, topics, or problems "were on" the test.
 - Scanned, photographed, transcribed, or paraphrased pages of test booklets or screens.
 - Requests for any of the above (in issues, discussions, or pull requests).
 
 If you took the AFOQT, you may share **general, non-content** experience — for example, "pace yourself on Arithmetic Reasoning" or "bring the ID your TCO told you to bring." If you are unsure whether something crosses the line, **leave it out** and ask your cadre.
+
+## What the Air Force says about prep materials
+
+- **AFROTC guidance**, as quoted by detachments such as [Rutgers](https://afrotc.rutgers.edu/afoqt), allows cadets to use any materials covering the *general areas* the AFOQT measures, as long as they are chosen **without knowledge of actual AFOQT content**. Every resource here must meet that standard.
+- **AFPC's prep page** says AFPC doesn't endorse any particular prep method and reviews prep materials only to confirm they don't amount to test compromise. A link in this library is not an Air Force endorsement.
+- **OATTS** is the Air Force-endorsed familiarization software. We **link to its official page only**. We don't rehost its installers, copy its lessons or practice questions, or post screenshots of its content. That keeps cadets on the latest official version and keeps its material where its owners put it.
 
 ## Cadets who have already tested
 
@@ -38,7 +46,8 @@ Detachments state that under AFROTC policy, cadets who have taken the AFOQT may 
 
 Before a link is added, check that it:
 
-- Does **not** claim to have "real," "actual," "leaked," or "recalled" AFOQT questions.
+- Does **not** claim to have "real," "actual," "leaked," or "recalled" AFOQT or TBAS questions.
+- Does **not** offer OATTS downloads from anywhere other than <https://af-oatts.github.io/>.
 - Does **not** collect or repost content from people who have taken the test.
 - Is free to access, or is clearly tagged as commercial.
 - Comes from a source you can identify (a government agency, school, publisher, or named creator).
@@ -55,7 +64,7 @@ Videos should be watched before they're added. If a video was added from its tit
 Content should read the way good instruction from cadre would:
 
 - **Accurate and sourced.** Factual claims about the test link to an official source and carry a "last verified" date.
-- **Defers to authority.** Policy questions (minimum scores, waivers, retests, eligibility) are always sent to detachment cadre and official publications.
+- **Defers to authority.** Policy details (deadlines, minimum scores, retests, eligibility) appear only when **summarized from an official AFROTC or Air Force page**, with a link and the date it was checked, and with a reminder that the reader's detachment cadre have the final word. Detachment-specific rules are labeled as local. Waivers and personal eligibility questions always go to cadre.
 - **Professional.** No hype, guarantees, "hacks," or "secrets." No disparaging remarks about the test, the Air Force, cadre, or other cadets.
 - **Inclusive and respectful.** Written for every cadet, regardless of background or starting point.
 - **No personal information.** No names, scores, or identifying details about any cadet, cadre member, or test taker.

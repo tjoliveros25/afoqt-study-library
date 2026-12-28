@@ -6,6 +6,7 @@
 *Aircraft parts and controls, aerodynamics, instruments, and airport basics.*
 
 **📄 Official**
+- [OATTS](https://af-oatts.github.io/) · The Air Force-endorsed familiarization software. Start with its AFOQT lessons, strategies, and knowledge checks. See [how to get it](../README.md#getting-oatts).
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Format and sample items.
 - [FAA Pilot's Handbook of Aeronautical Knowledge](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak) · The single best free resource for this section. Start with aircraft structure, principles of flight, and flight controls.
 - [FAA Aviation Handbooks](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) · Free *Airplane Flying Handbook* and more.
@@ -24,6 +25,6 @@
 
 ---
 
-[← Block Counting](11-block-counting.md) · [All subtests](../README.md#subtests)
+[← Block Counting](11-block-counting.md) · [All subtests](../README.md#subtests) · [Study tracker](../general/study-tracker.md)
 
-*Last checked: 2026-12-15*
+*Last checked: 2026-12-28*

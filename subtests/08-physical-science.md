@@ -6,6 +6,7 @@
 *High-school physics, chemistry, and earth/space science.*
 
 **📄 Official**
+- [OATTS](https://af-oatts.github.io/) · The Air Force-endorsed familiarization software. Start with its AFOQT lessons, strategies, and knowledge checks. See [how to get it](../README.md#getting-oatts).
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Format and sample items.
 
 **📚 Books**
@@ -25,6 +26,6 @@
 
 ---
 
-[← Self-Description Inventory](07-self-description-inventory.md) · [All subtests](../README.md#subtests) · [Table Reading →](09-table-reading.md)
+[← Self-Description Inventory](07-self-description-inventory.md) · [All subtests](../README.md#subtests) · [Study tracker](../general/study-tracker.md) · [Table Reading →](09-table-reading.md)
 
-*Last checked: 2026-12-15*
+*Last checked: 2026-12-28*

@@ -6,6 +6,7 @@
 *3D spatial reasoning: how many blocks does a given block touch?*
 
 **📄 Official**
+- [OATTS](https://af-oatts.github.io/) · The Air Force-endorsed familiarization software. Start with its AFOQT lessons, strategies, and knowledge checks. See [how to get it](../README.md#getting-oatts).
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Read the directions on what counts as "touching."
 
 **📚 Books**
@@ -20,6 +21,6 @@
 
 ---
 
-[← Instrument Comprehension](10-instrument-comprehension.md) · [All subtests](../README.md#subtests) · [Aviation Information →](12-aviation-information.md)
+[← Instrument Comprehension](10-instrument-comprehension.md) · [All subtests](../README.md#subtests) · [Study tracker](../general/study-tracker.md) · [Aviation Information →](12-aviation-information.md)
 
-*Last checked: 2026-12-15*
+*Last checked: 2026-12-28*

@@ -6,6 +6,7 @@
 *How you'd handle realistic leadership situations. Your AFROTC coursework and Leadership Lab are the best preparation.*
 
 **📄 Official**
+- [OATTS](https://af-oatts.github.io/) · The Air Force-endorsed familiarization software. Start with its AFOQT lessons, strategies, and knowledge checks. See [how to get it](../README.md#getting-oatts).
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Describes the format.
 - [Air Force Core Values](https://www.airforce.com/mission/vision) — airforce.com · Integrity First, Service Before Self, Excellence In All We Do.
 - ["The Little Blue Book": U.S. Air Force Core Values (1997, archived)](https://webarchive.library.unt.edu/web/20130214002449/http://www.peterson.af.mil/shared/media/document/AFD-090212-058.pdf) · The classic explanation of what each core value looks like in practice.
@@ -19,6 +20,6 @@
 
 ---
 
-[← Reading Comprehension](05-reading-comprehension.md) · [All subtests](../README.md#subtests) · [Self-Description Inventory →](07-self-description-inventory.md)
+[← Reading Comprehension](05-reading-comprehension.md) · [All subtests](../README.md#subtests) · [Study tracker](../general/study-tracker.md) · [Self-Description Inventory →](07-self-description-inventory.md)
 
-*Last checked: 2026-12-15*
+*Last checked: 2026-12-28*

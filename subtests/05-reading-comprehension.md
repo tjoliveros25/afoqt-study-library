@@ -6,6 +6,7 @@
 *Main idea, details, and inference from short passages.*
 
 **📄 Official**
+- [OATTS](https://af-oatts.github.io/) · The Air Force-endorsed familiarization software. Start with its AFOQT lessons, strategies, and knowledge checks. See [how to get it](../README.md#getting-oatts).
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Format and sample items.
 
 **📚 Books**
@@ -20,6 +21,6 @@
 
 ---
 
-[← Math Knowledge](04-math-knowledge.md) · [All subtests](../README.md#subtests) · [Situational Judgment →](06-situational-judgment.md)
+[← Math Knowledge](04-math-knowledge.md) · [All subtests](../README.md#subtests) · [Study tracker](../general/study-tracker.md) · [Situational Judgment →](06-situational-judgment.md)
 
-*Last checked: 2026-12-15*
+*Last checked: 2026-12-28*

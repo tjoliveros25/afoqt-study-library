@@ -1,0 +1,32 @@
+# Checks every link in the library once a week and on every pull request.
+# Broken links show up in the Actions tab; nothing is changed automatically.
+name: Link check
+
+on:
+  pull_request:
+  schedule:
+    - cron: "17 14 * * 1"   # Mondays, 14:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # af.mil pages need DoD certificates; YouTube and Reddit often block automated checks.
+          args: >-
+            --no-progress
+            --exclude-path archive
+            --exclude 'access\.afpc\.af\.mil'
+            --exclude 'youtube\.com'
+            --exclude 'reddit\.com'
+            --accept 200,429
+            './**/*.md'
+          fail: true
