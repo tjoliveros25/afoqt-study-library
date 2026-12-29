@@ -77,4 +77,4 @@ Content should read the way good instruction from cadre would:
 
 ## Reporting
 
-Use the **Report content** issue template, or contact a maintainer privately. Do **not** quote the suspected test content in a public issue — describe its location (file and line) instead.
+Use the **Report content** issue template, or email the maintainer privately at [tristan.oliveros.dev@gmail.com](mailto:tristan.oliveros.dev@gmail.com). Do **not** quote the suspected test content in a public issue — describe its location (file and line) instead.
