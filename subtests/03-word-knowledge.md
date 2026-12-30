@@ -1,7 +1,7 @@
 # 3. Word Knowledge
 
 > Unofficial. Links to resources only — no test questions or answers. See [INTEGRITY.md](../INTEGRITY.md).  
-> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice · 🏷️ = commercial
+> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice → 🤖 AI · 🏷️ = commercial
 
 *Vocabulary: finding the word closest in meaning.*
 
@@ -10,17 +10,21 @@
 - [AFOQT Information Pamphlet](https://www.airforce.com/content/dam/airforce/en/pdf/AFOQT_PracticePamphlet.pdf) · Format and sample items.
 
 **📚 Books**
-- ***Word Power Made Easy*** — Norman Lewis · Step-by-step vocabulary building through roots and word families, with built-in review tests.
-- ***Merriam-Webster's Vocabulary Builder*** — Merriam-Webster · Learns words in groups by Greek and Latin roots.
+- 🏷️ ***Word Power Made Easy*** — Norman Lewis · [Amazon](https://www.amazon.com/dp/110187385X) · Step-by-step vocabulary building through roots and word families, with built-in review tests.
+- 🏷️ ***Merriam-Webster's Vocabulary Builder*** — Merriam-Webster · [Amazon](https://www.amazon.com/dp/0877798559) · Learns words in groups by Greek and Latin roots.
 
 **🌐 Websites**
 - [Vocabulary.com](https://www.vocabulary.com) · Adaptive vocabulary learning.
 - [Merriam-Webster](https://www.merriam-webster.com) · Definitions, usage notes, word of the day.
 - [Online Etymology Dictionary](https://www.etymonline.com) · Word roots and prefixes — learn one root, unlock dozens of words.
+- [Khan Academy — Digital SAT Reading and Writing](https://www.khanacademy.org/digital-sat) · Free lessons and practice on words in context, main ideas, and inferences.
 
 **🛠️ Practice**
 - [Anki](https://apps.ankiweb.net) · Free spaced-repetition flashcards. Build your own vocabulary deck.
 - 🏷️ [Test-Guide AFOQT practice](https://www.test-guide.com/free-afoqt-practice-tests.html) · Includes two free Word Knowledge sets.
+
+**🤖 Study with AI**
+- [A copy-and-paste tutor prompt for this subtest](../general/ai-study-guide.md#word-knowledge) · Read [the rules](../general/ai-study-guide.md#the-rules) first, and check every answer.
 
 ---
 

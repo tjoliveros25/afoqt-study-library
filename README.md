@@ -16,6 +16,8 @@
   <a href="general/afrotc-requirements.md">What AFROTC says</a> ·
   <a href="#subtests">Subtests</a> ·
   <a href="general/tbas-and-pcsm.md">TBAS &amp; PCSM</a> ·
+  <a href="general/whole-test-resources.md">Books &amp; Khan Academy</a> ·
+  <a href="general/ai-study-guide.md">Study with AI</a> ·
   <a href="general/study-tracker.md">Study tracker</a> ·
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>
@@ -34,6 +36,7 @@ A cadet-built index of **official and free resources** (software, books, website
 - [Subtests](#subtests)
 - [TBAS & PCSM](#tbas--pcsm)
 - [Study tools](#study-tools)
+- [Studying with AI](#studying-with-ai)
 - [Red flags: what to avoid](#red-flags-what-to-avoid)
 
 ## Start here: official sources
@@ -78,7 +81,7 @@ Full summary, detachment differences, and sources: **[What AFROTC says →](gene
 
 ## Subtests
 
-Each page lists resources in the same order: **📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice** · 🏷️ = commercial (not an endorsement)
+Each page lists resources in the same order: **📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice → 🤖 AI** · 🏷️ = commercial (not an endorsement)
 
 Question counts and times come from public detachment and test-administrator pages. **Confirm them with your TCO, as they can change.**
 
@@ -111,8 +114,21 @@ The **TBAS** is a computer-based test of psychomotor, spatial, and multitasking 
 |------|---------------|
 | [Study advice](general/study-advice.md) | A simple five-step plan, AFROTC's prep advice, what cadets recommend, tips videos |
 | [Study tracker](general/study-tracker.md) | A checklist to copy and tick off, subtest by subtest |
-| [Whole-test resources](general/whole-test-resources.md) | OATTS, prep books that cover every subtest, free full-length practice, courses and channels |
+| [Whole-test resources](general/whole-test-resources.md) | OATTS, prep books (publisher, Amazon, and free library options), Khan Academy courses by subtest, free practice, courses, and study services |
+| [Studying with generative AI](general/ai-study-guide.md) | Using a chatbot as a tutor: the rules, what it's good and bad at, and copy-and-paste prompts for each subtest |
 | [How to use GitHub](docs/HOWTO.md) | For cadets new to GitHub: reading, downloading, using the tracker, suggesting a resource |
+
+[⬆ Back to top](#afoqt-study-library)
+
+## Studying with AI
+
+AI chatbots can be a good tutor: explaining a concept another way, quizzing you one question at a time, and finding where your math went wrong. They also make confident mistakes, and they're never a way around test integrity.
+
+- **Never** paste, type, or describe real test content, or ask for "real" questions.
+- **Check** every answer against official material, OATTS, or a textbook.
+- **Keep out** personal information, and don't upload commercial prep books.
+
+**[Studying with generative AI →](general/ai-study-guide.md)** (rules, what AI is good and bad at, and prompts for each subtest)
 
 [⬆ Back to top](#afoqt-study-library)
 
@@ -124,7 +140,8 @@ Stay away from, and [report](INTEGRITY.md#reporting), any resource that:
 - Asks people who took the test to share what was on it.
 - Offers OATTS from anywhere other than its official page.
 - Promises a guaranteed score.
-- Offers pirated copies of prep books.
+- Offers pirated copies of prep books, including "free PDF" downloads of commercial guides.
+- Is an AI tool or site that claims to generate "real" or "actual" AFOQT questions, or asks you to type in what was on your test.
 
 Sharing or possessing actual test content is test compromise. See [INTEGRITY.md](INTEGRITY.md).
 
@@ -139,6 +156,8 @@ Know a great resource? See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of C
 - **Videos** were selected from their titles and descriptions. Watch one before you rely on it, and report any that cross the line.
 - **Policy details** are summarized from public AFROTC and detachment pages with links and check dates. They can change; your cadre have the final word.
 - This project uses **no Air Force or Space Force logos or insignia**. The banner is an original illustration of a generic flight instrument.
+- **Retailer links** (Amazon) are plain links with no affiliate or referral codes; this project earns nothing from them.
+- **Product and company names** (book publishers, Amazon, Khan Academy, AI tools) are trademarks of their owners, used only to identify them. Listing a product is not an endorsement.
 - Content is licensed [CC BY 4.0](LICENSE.md); linked resources belong to their owners.
 
 [⬆ Back to top](#afoqt-study-library)

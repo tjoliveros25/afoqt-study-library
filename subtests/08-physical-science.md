@@ -1,7 +1,7 @@
 # 8. Physical Science
 
 > Unofficial. Links to resources only — no test questions or answers. See [INTEGRITY.md](../INTEGRITY.md).  
-> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice · 🏷️ = commercial
+> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice → 🤖 AI · 🏷️ = commercial
 
 *High-school physics, chemistry, and earth/space science.*
 
@@ -23,6 +23,9 @@
 
 **🛠️ Practice**
 - [PhET Interactive Simulations](https://phet.colorado.edu) — University of Colorado Boulder · Free simulations for forces, energy, circuits, waves, gases.
+
+**🤖 Study with AI**
+- [A copy-and-paste tutor prompt for this subtest](../general/ai-study-guide.md#physical-science) · Read [the rules](../general/ai-study-guide.md#the-rules) first, and check every answer.
 
 ---
 

@@ -1,7 +1,7 @@
 # 6. Situational Judgment
 
 > Unofficial. Links to resources only — no test questions or answers. See [INTEGRITY.md](../INTEGRITY.md).  
-> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice · 🏷️ = commercial
+> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice → 🤖 AI · 🏷️ = commercial
 
 *How you'd handle realistic leadership situations. Your AFROTC coursework and Leadership Lab are the best preparation.*
 
@@ -17,6 +17,9 @@
 
 **🎥 Videos**
 - 🏷️ [AFOQT Situational Judgment free practice question](https://www.youtube.com/watch?v=eFJC1c5Pa0Y) — YouTube (iPREP) · Walkthrough of how to reason through a scenario.
+
+**🤖 Study with AI**
+- [A copy-and-paste tutor prompt for this subtest](../general/ai-study-guide.md#situational-judgment) · Read [the rules](../general/ai-study-guide.md#the-rules) first, and check every answer. Use it to practice reasoning through a situation; it does not know how the test is scored.
 
 ---
 

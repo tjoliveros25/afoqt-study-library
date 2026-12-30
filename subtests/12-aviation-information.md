@@ -1,7 +1,7 @@
 # 12. Aviation Information
 
 > Unofficial. Links to resources only — no test questions or answers. See [INTEGRITY.md](../INTEGRITY.md).  
-> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice · 🏷️ = commercial
+> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice → 🤖 AI · 🏷️ = commercial
 
 *Aircraft parts and controls, aerodynamics, instruments, and airport basics.*
 
@@ -12,7 +12,7 @@
 - [FAA Aviation Handbooks](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) · Free *Airplane Flying Handbook* and more.
 
 **📚 Books**
-- ***Stick and Rudder: An Explanation of the Art of Flying*** — Wolfgang Langewiesche (1944) · A classic, still in print, on how airplanes actually fly — angle of attack, lift, and control.
+- 🏷️ ***Stick and Rudder: An Explanation of the Art of Flying*** — Wolfgang Langewiesche (1944) · [Amazon](https://www.amazon.com/dp/0070362408) · A classic, still in print, on how airplanes actually fly — angle of attack, lift, and control.
 - 🏷️ Aviation chapters in [Barron's or Trivium](../general/whole-test-resources.md#books-that-cover-the-whole-test).
 
 **🌐 Websites**
@@ -22,6 +22,9 @@
 
 **🎥 Videos**
 - 🏷️ [AFOQT Aviation Information Review, Part 1](https://www.youtube.com/watch?v=dh3dBBo31I8) and [Part 2](https://www.youtube.com/watch?v=H3lQcS4psQA) — YouTube (ASVAB Tutoring lesson series) · AFOQT-focused review.
+
+**🤖 Study with AI**
+- [A copy-and-paste tutor prompt for this subtest](../general/ai-study-guide.md#aviation-information) · Read [the rules](../general/ai-study-guide.md#the-rules) first, and check every answer.
 
 ---
 

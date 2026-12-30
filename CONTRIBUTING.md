@@ -22,7 +22,7 @@ Thanks for helping other cadets find good resources. Please read [INTEGRITY.md](
 
    Each subtest page lists resources under the same headings, in this order:
 
-   **📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice**
+   **📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice → 🤖 AI**
 
    Put your link under the matching heading. If the heading doesn't exist yet on that page, add it in the right place in that order.
 
@@ -32,10 +32,10 @@ Thanks for helping other cadets find good resources. Please read [INTEGRITY.md](
    - [Title](https://link) — Source · One-line note on why it's useful.
    ```
 
-   For books, give the title in italics, the author, and a link only to a free copy or the publisher's page (never a retailer or affiliate link):
+   For books, give the title in italics and the author. You can link a free copy, the publisher's page, and a plain retailer page. For Amazon, use only `https://www.amazon.com/dp/` followed by the book's ISBN-10, with nothing after it: **no affiliate, referral, or tracking codes**. Never link a "free PDF" of a commercial book.
 
    ```
-   - ***Book Title*** — Author · One-line note.
+   - 🏷️ ***Book Title*** — Author · [Publisher page](https://link) · [Amazon](https://www.amazon.com/dp/ISBN10) · One-line note.
    ```
 
    Add 🏷️ at the start of the line if the resource is commercial or comes from a company that sells prep products.
@@ -48,12 +48,14 @@ Thanks for helping other cadets find good resources. Please read [INTEGRITY.md](
 - ✅ Official sources, free educational sites, government handbooks, open textbooks
 - ✅ Videos that **teach a concept** (how an attitude indicator works, how to set up a rate problem)
 - ✅ Free practice from prep companies, tagged 🏷️
-- ✅ Books that build general knowledge (vocabulary, math, science, aviation, leadership), free or commercial
+- ✅ Books that build general knowledge (vocabulary, math, science, aviation, leadership), free or commercial, with plain publisher or retailer links
+- ✅ Study prompts for [the AI guide](general/ai-study-guide.md) that teach general skills and follow its rules
 - ✅ General study advice that doesn't describe test content
 - ❌ Anything claiming "real," "actual," "leaked," or "recalled" questions
 - ❌ OATTS installers, lessons, questions, or screenshots copied into this repo. Link to <https://af-oatts.github.io/> instead
 - ❌ Air Force or Space Force logos, emblems, or insignia
-- ❌ Links to paid content without a 🏷️ tag, or affiliate/referral links
+- ❌ Links to paid content without a 🏷️ tag, or affiliate, referral, or tracking links
+- ❌ AI-generated practice questions or bulk AI-written pages. If AI helped you write a contribution, check every fact and link yourself and say so in the pull request
 - ❌ Pirated copies of books or courses
 - ❌ Personal information about anyone
 
@@ -63,6 +65,6 @@ Anyone can suggest a public resource. If you've **already taken the AFOQT**, sti
 
 ## Review
 
-A maintainer checks every pull request for integrity, link quality, and tone before merging. An automatic link check runs on every pull request and once a week (see the **Actions** tab). Maintainers should ask detachment cadre to look over the repository periodically.
+A maintainer checks every pull request for integrity, link quality, and tone before merging. A weekly link-check workflow is included in `_github/workflows/`; it runs once a maintainer moves it to `.github/workflows/` (results then show in the **Actions** tab). Maintainers should ask detachment cadre to look over the repository periodically.
 
 Please also follow the [Code of Conduct](CODE_OF_CONDUCT.md).

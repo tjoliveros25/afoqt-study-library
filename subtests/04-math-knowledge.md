@@ -1,7 +1,7 @@
 # 4. Math Knowledge
 
 > Unofficial. Links to resources only — no test questions or answers. See [INTEGRITY.md](../INTEGRITY.md).  
-> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice · 🏷️ = commercial
+> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice → 🤖 AI · 🏷️ = commercial
 
 *Algebra and geometry concepts and formulas.*
 
@@ -15,7 +15,7 @@
 - 🏷️ Math chapters in [Barron's or Trivium](../general/whole-test-resources.md#books-that-cover-the-whole-test).
 
 **🌐 Websites**
-- [Khan Academy — Math](https://www.khanacademy.org/math) · Algebra 1 and Geometry courses with mastery tracking.
+- [Khan Academy — Algebra 1](https://www.khanacademy.org/math/algebra), [Basic geometry and measurement](https://www.khanacademy.org/math/basic-geo), and [High school geometry](https://www.khanacademy.org/math/geometry) · Free courses with mastery tracking.
 
 **🎥 Videos**
 - 🏷️ [AFOQT Math Knowledge Review](https://www.youtube.com/watch?v=nCgTO21v9rY) — YouTube (ASVAB Tutoring) · Review of tested algebra and geometry concepts.
@@ -23,6 +23,9 @@
 
 **🛠️ Practice**
 - 🏷️ [Test-Guide AFOQT practice](https://www.test-guide.com/free-afoqt-practice-tests.html) · Includes two free Math Knowledge sets.
+
+**🤖 Study with AI**
+- [A copy-and-paste tutor prompt for this subtest](../general/ai-study-guide.md#math-knowledge) · Read [the rules](../general/ai-study-guide.md#the-rules) first, and check every answer.
 
 ---
 

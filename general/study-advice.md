@@ -20,6 +20,8 @@
 
 Short daily sessions beat cramming.
 
+**Free help along the way:** [Khan Academy courses by subtest](whole-test-resources.md#khan-academy-by-subtest), [library books through Libby or WorldCat](whole-test-resources.md#get-books-free-or-cheaper), and an AI chatbot used as a tutor, never an answer key ([how to study with AI](ai-study-guide.md)).
+
 ## What AFROTC recommends
 
 From [afrotc.com](https://www.afrotc.com/what-it-takes/academic/) (paraphrased, checked 2026-12-28):

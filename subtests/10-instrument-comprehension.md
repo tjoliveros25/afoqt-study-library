@@ -1,7 +1,7 @@
 # 10. Instrument Comprehension
 
 > Unofficial. Links to resources only — no test questions or answers. See [INTEGRITY.md](../INTEGRITY.md).  
-> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice · 🏷️ = commercial
+> Order: 📄 Official → 📚 Books → 🌐 Websites → 🎥 Videos → 🛠️ Practice → 🤖 AI · 🏷️ = commercial
 
 *Reading the attitude indicator and compass to picture an aircraft's heading, pitch, and bank.*
 
@@ -14,6 +14,9 @@
 **📚 Books**
 - 🏷️ Instrument comprehension chapters in [Barron's or Trivium](../general/whole-test-resources.md#books-that-cover-the-whole-test).
 
+**🌐 Websites**
+- 🏷️ [Attitude Indicator: How It Works](https://www.boldmethod.com/blog/learn-to-fly/systems/how-does-an-attitude-indicator-work/) — Boldmethod · Illustrated article on how the instrument shows pitch and bank, for round dials and glass cockpits.
+
 **🎥 Videos**
 - [How the Attitude Indicator Works (Private Pilot Ground Lesson 29)](https://www.youtube.com/watch?v=ZBU55yIje-Y) — YouTube · Everything a student pilot needs to know about the instrument.
 - [The Attitude Indicator](https://www.youtube.com/watch?v=ohBZHKIIA_c) — YouTube · How it works and how to read it, with graphic examples.
@@ -23,6 +26,9 @@
 
 **🛠️ Practice**
 - [FlightGear](https://www.flightgear.org) · Free, open-source flight simulator — watch the instruments respond as you bank and climb.
+
+**🤖 Study with AI**
+- [A copy-and-paste tutor prompt for this subtest](../general/ai-study-guide.md#instrument-comprehension) · Read [the rules](../general/ai-study-guide.md#the-rules) first, and check every answer. Use it to understand the instruments, then practice the real format in OATTS.
 
 ---
 

@@ -34,6 +34,17 @@ Detachments state that under AFROTC policy, cadets who have taken the AFOQT may 
 - Do not use this repository's issues, discussions, or any linked chat to run study groups that mix tested and untested cadets.
 - Maintainers who have already tested should ask their cadre whether maintaining this project is appropriate, and follow their guidance.
 
+## AI tools and test integrity
+
+AI chatbots are fine as a study tutor for the general skills the AFOQT measures. The same bright line applies to them as to people:
+
+- Never paste, type, or describe real AFOQT or TBAS content into an AI tool, and never ask one for "real," "recalled," or "leaked" questions.
+- Don't present AI-made practice as AFOQT questions, and don't submit AI-generated practice sets to this repository.
+- Don't upload commercial prep books or paid course material to an AI tool; use your own notes and open or public sources.
+- On government computers and networks, use only the tools your unit has approved.
+
+Full rules and prompts: [Studying with generative AI](general/ai-study-guide.md).
+
 ## What *is* welcome
 
 - Links to **official** preparation material published by the Air Force or its test administrator.
@@ -50,6 +61,8 @@ Before a link is added, check that it:
 - Does **not** offer OATTS downloads from anywhere other than <https://af-oatts.github.io/>.
 - Does **not** collect or repost content from people who have taken the test.
 - Is free to access, or is clearly tagged as commercial.
+- Uses a plain link: no affiliate, referral, or tracking codes. Retailer links (such as Amazon) are allowed only in that plain form.
+- Is not an AI tool or site that claims to produce "real" AFOQT or TBAS questions.
 - Comes from a source you can identify (a government agency, school, publisher, or named creator).
 
 Videos should be watched before they're added. If a video was added from its title and description alone, say so in the pull request so a maintainer can watch it.
