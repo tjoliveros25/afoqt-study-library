@@ -19,6 +19,9 @@
 
 **🎥 Videos**
 - [AFOQT Reading Comprehension Practice](https://www.youtube.com/watch?v=AWdJuZN2v3o) — YouTube · Practice on main ideas and supporting details.
+- 🏷️ SAT · [All of SAT Reading Explained in 21 Minutes](https://www.youtube.com/watch?v=AsvYIJ1rLJE) — The SAT Gamified · Overview of SAT reading question types and how to approach each. SAT passages run longer, so use it for method, not timing. [Why these SAT picks](../general/whole-test-resources.md#sat-videos-that-teach-the-same-skills)
+- 🏷️ SAT · [Words in Context (Vocab) Questions on the Digital SAT](https://www.youtube.com/watch?v=dFQaoOGYhTk) — Ivy League Mentors · Working out what a word means from the sentence around it.
+- Grammar · [Grammar and English videos](../general/whole-test-resources.md#grammar-and-english) · Reading a sentence exactly as written starts with knowing how it's built. Several kinds of grammar channels, checked the same way.
 
 **🤖 Study with AI**
 - [A copy-and-paste tutor prompt for this subtest](../general/ai-study-guide.md#reading-comprehension) · Read [the rules](../general/ai-study-guide.md#the-rules) first, and check every answer.

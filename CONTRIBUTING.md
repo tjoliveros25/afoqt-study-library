@@ -47,6 +47,7 @@ Thanks for helping other cadets find good resources. Please read [INTEGRITY.md](
 
 - ✅ Official sources, free educational sites, government handbooks, open textbooks
 - ✅ Videos that **teach a concept** (how an attitude indicator works, how to set up a rate problem)
+- ✅ SAT or ACT videos that teach the same math, vocabulary, or reading skills. List them with their view and like counts and the date you checked, as in [SAT videos that teach the same skills](general/whole-test-resources.md#sat-videos-that-teach-the-same-skills)
 - ✅ Free practice from prep companies, tagged 🏷️
 - ✅ Books that build general knowledge (vocabulary, math, science, aviation, leadership), free or commercial, with plain publisher or retailer links
 - ✅ Study prompts for [the AI guide](general/ai-study-guide.md) that teach general skills and follow its rules

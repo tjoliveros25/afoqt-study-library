@@ -20,6 +20,9 @@
 - 🏷️ [AFOQT Arithmetic Reasoning Review](https://www.youtube.com/watch?v=omXy86PZtnY) — YouTube (ASVAB Tutoring) · Full review of word-problem types.
 - [Math Antics](https://www.youtube.com/@mathantics) — YouTube channel · Rebuilds fractions, decimals, percents, and long division from the ground up.
 - [The Organic Chemistry Tutor](https://www.youtube.com/@TheOrganicChemistryTutor) — YouTube channel · Clear worked examples on almost every math topic, despite the name.
+- 🏷️ SAT · [All of SAT Math Explained in 26 Minutes](https://www.youtube.com/watch?v=1bTkbmHx944) — LearnSATMath · Fast tour that includes rates, ratios, and percents. Skip the Desmos parts: no calculator on the AFOQT. [Why these SAT picks](../general/whole-test-resources.md#sat-videos-that-teach-the-same-skills)
+- 🏷️ SAT · [SAT Math FULL REVIEW](https://www.youtube.com/watch?v=Dp291sIwtYk) — Scalar Learning · Long strategy-by-strategy review. Use the chapter list to jump to a topic.
+- SAT · [SAT Math FULL Review & Exam Prep](https://www.youtube.com/watch?v=qy9htgwZDkg) — Prepworks Education · Topic-by-topic review with worked problems.
 
 **🛠️ Practice**
 - 🏷️ [Test-Guide AFOQT practice](https://www.test-guide.com/free-afoqt-practice-tests.html) · Includes two free Arithmetic Reasoning sets.

@@ -20,6 +20,7 @@
 **🎥 Videos**
 - 🏷️ [AFOQT Verbal Analogy Review, Part 2](https://www.youtube.com/watch?v=ZOHyNXMvyJc) — YouTube (ASVAB Tutoring lesson series) · Walkthrough of analogy relationship types.
 - [AFOQT Verbal Analogies Revision](https://www.youtube.com/watch?v=y7RqOe-3Dms) — YouTube · Overview of word relationships and logical connections.
+- 🏷️ SAT · [Words in Context (Vocab) Questions on the Digital SAT](https://www.youtube.com/watch?v=dFQaoOGYhTk) — Ivy League Mentors · Working out a word's meaning from context, which helps when an analogy uses a word you half know. [Why these SAT picks](../general/whole-test-resources.md#sat-videos-that-teach-the-same-skills)
 
 **🤖 Study with AI**
 - [A copy-and-paste tutor prompt for this subtest](../general/ai-study-guide.md#verbal-analogies) · Read [the rules](../general/ai-study-guide.md#the-rules) first, and check every answer.

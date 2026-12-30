@@ -19,6 +19,9 @@
 - [Online Etymology Dictionary](https://www.etymonline.com) · Word roots and prefixes — learn one root, unlock dozens of words.
 - [Khan Academy — Digital SAT Reading and Writing](https://www.khanacademy.org/digital-sat) · Free lessons and practice on words in context, main ideas, and inferences.
 
+**🎥 Videos**
+- 🏷️ SAT · [Words in Context (Vocab) Questions on the Digital SAT](https://www.youtube.com/watch?v=dFQaoOGYhTk) — Ivy League Mentors · An 8-minute method for working out a word's meaning from the sentence around it. [Why these SAT picks](../general/whole-test-resources.md#sat-videos-that-teach-the-same-skills)
+
 **🛠️ Practice**
 - [Anki](https://apps.ankiweb.net) · Free spaced-repetition flashcards. Build your own vocabulary deck.
 - 🏷️ [Test-Guide AFOQT practice](https://www.test-guide.com/free-afoqt-practice-tests.html) · Includes two free Word Knowledge sets.
